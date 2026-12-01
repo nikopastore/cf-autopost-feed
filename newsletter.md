@@ -1,19 +1,19 @@
-# Career Forge — Weekly Digest (2026-11-24)
+# Career Forge — Weekly Digest (2026-12-01)
 
 ## Top Posts
-- **Start with a strong summary statement—it's your first impression! 💡📄**  
+- **⚡ Identify target companies quickly with focused AI prompts! 🚀**  
   score=0.0 | style=unspecified | cta=question
-- **Introverts can thrive in networking by practicing scripts and setting a manageable cadence. 📅🤝**  
+- **📊 75% of candidates miss out on higher offers by not negotiating—get proactive! 💪**  
   score=0.0 | style=unspecified | cta=question
-- **Capture attention in interviews with concise answers—land that offer! 🎯💡**  
+- **Optimize your resume for ATS with AI-driven keywords and metrics! 🤖📈**  
   score=0.0 | style=unspecified | cta=question
-- **🧩 Boost your career growth by dedicating one hour each week to a focused review. ⏰📈**  
+- **Optimize your resume for ATS with AI tactics 🔍🤖.**  
   score=0.0 | style=unspecified | cta=question
-- **Showcase impact over tenure—highlight results, not just years. 💼🚀**  
+- **Craft a standout 5-slide 'About Me' for calls—showcase impact, skills, and fit! 🎯📈**  
   score=0.0 | style=unspecified | cta=question
-- **🎯 📉 70% of job seekers regret their decision within six months. Spot red flags early to avoid joining them.**  
+- **Navigate tech layoffs with a strategic plan 🧭🚀.**  
   score=0.0 | style=unspecified | cta=question
-- **⚡ Prepare for behavioral interviews with structured answers. 🚀**  
+- **Showcase your projects with impact and clarity 🌟📊.**  
   score=0.0 | style=unspecified | cta=question
 
 ## What worked (averages)
