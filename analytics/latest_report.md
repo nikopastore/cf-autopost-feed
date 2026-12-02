@@ -1,9 +1,11 @@
 # Career Forge — Analytics Report
 
-_Generated: 2026-12-01T03:06:10.806993-07:00_
+_Generated: 2026-12-02T06:02:47.147263-07:00_
 
 ## Top 5 Posts (by engagement score)
 
+- **Build a proof-of-work project in 48h to wow hiring managers! 🚀💼**  
+  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-02T04:38:50-07:00 | style=unspecified | cta=question
 - **⚡ Identify target companies quickly with focused AI prompts! 🚀**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-11-30T20:40:01-07:00 | style=unspecified | cta=question
 - **📊 75% of candidates miss out on higher offers by not negotiating—get proactive! 💪**  
@@ -12,8 +14,6 @@ _Generated: 2026-12-01T03:06:10.806993-07:00_
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-11-28T13:48:15-07:00 | style=unspecified | cta=question
 - **Optimize your resume for ATS with AI tactics 🔍🤖.**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-11-27T14:51:14-07:00 | style=unspecified | cta=question
-- **Craft a standout 5-slide 'About Me' for calls—showcase impact, skills, and fit! 🎯📈**  
-  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-11-26T15:10:43-07:00 | style=unspecified | cta=question
 
 ## Performance by Style
 
@@ -27,23 +27,23 @@ _Generated: 2026-12-01T03:06:10.806993-07:00_
 - swipe_headlines: avg_score=0.0 (n=1)
 - template_drop: avg_score=0.0 (n=5)
 - unknown: avg_score=0.0 (n=19)
-- unspecified: avg_score=0.0 (n=411)
+- unspecified: avg_score=0.0 (n=412)
 
 ## Performance by CTA Type
 
-- question: avg_score=0.0 (n=450)
+- question: avg_score=0.0 (n=451)
 - tip: avg_score=0.0 (n=2)
 - unknown: avg_score=0.0 (n=19)
 
 ## Emoji Count in Title
 
 - 0: avg_score=0.0 (n=9)
-- 2: avg_score=0.0 (n=383)
+- 2: avg_score=0.0 (n=384)
 - 3+: avg_score=0.0 (n=79)
 
 ## Title Length
 
-- <= 120: avg_score=0.0 (n=460)
+- <= 120: avg_score=0.0 (n=461)
 - <= 160: avg_score=0.0 (n=9)
 - <= 200: avg_score=0.0 (n=1)
 - <= 240: avg_score=0.0 (n=1)
@@ -51,16 +51,16 @@ _Generated: 2026-12-01T03:06:10.806993-07:00_
 ## Numbers / % / $ Present
 
 - no: avg_score=0.0 (n=198)
-- yes: avg_score=0.0 (n=273)
+- yes: avg_score=0.0 (n=274)
 
 ## Question Mark Present
 
-- yes: avg_score=0.0 (n=471)
+- yes: avg_score=0.0 (n=472)
 
 ## Bullets Present in Description
 
 - 0: avg_score=0.0 (n=6)
-- 1+: avg_score=0.0 (n=465)
+- 1+: avg_score=0.0 (n=466)
 
 ## Local Post Time Bucket
 
@@ -69,6 +69,7 @@ _Generated: 2026-12-01T03:06:10.806993-07:00_
 - evening: avg_score=0.0 (n=19)
 - late-afternoon: avg_score=0.0 (n=13)
 - morning: avg_score=0.0 (n=86)
+- night: avg_score=0.0 (n=1)
 
 ## Next experiments
 
