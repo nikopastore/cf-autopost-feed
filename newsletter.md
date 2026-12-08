@@ -1,19 +1,19 @@
-# Career Forge — Weekly Digest (2026-12-01)
+# Career Forge — Weekly Digest (2026-12-08)
 
 ## Top Posts
+- **Spotting red flags in job descriptions helps you dodge bad roles! 🚩🔍**  
+  score=0.0 | style=unspecified | cta=question
+- **🗂️ Avoid vague answers—be specific with examples to impress! 🎯**  
+  score=0.0 | style=unspecified | cta=question
+- **Boost your salary negotiation game—confidence is key! 💪💰**  
+  score=0.0 | style=unspecified | cta=question
+- **Track your job search like a pro: applications, interviews, and offers are your key metrics! 📈🎯**  
+  score=0.0 | style=unspecified | cta=question
+- **Create a robust behavioral interview question bank in 48h! 🤓📚**  
+  score=0.0 | style=unspecified | cta=question
+- **Build a proof-of-work project in 48h to wow hiring managers! 🚀💼**  
+  score=0.0 | style=unspecified | cta=question
 - **⚡ Identify target companies quickly with focused AI prompts! 🚀**  
-  score=0.0 | style=unspecified | cta=question
-- **📊 75% of candidates miss out on higher offers by not negotiating—get proactive! 💪**  
-  score=0.0 | style=unspecified | cta=question
-- **Optimize your resume for ATS with AI-driven keywords and metrics! 🤖📈**  
-  score=0.0 | style=unspecified | cta=question
-- **Optimize your resume for ATS with AI tactics 🔍🤖.**  
-  score=0.0 | style=unspecified | cta=question
-- **Craft a standout 5-slide 'About Me' for calls—showcase impact, skills, and fit! 🎯📈**  
-  score=0.0 | style=unspecified | cta=question
-- **Navigate tech layoffs with a strategic plan 🧭🚀.**  
-  score=0.0 | style=unspecified | cta=question
-- **Showcase your projects with impact and clarity 🌟📊.**  
   score=0.0 | style=unspecified | cta=question
 
 ## What worked (averages)
