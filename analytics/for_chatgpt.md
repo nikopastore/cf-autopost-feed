@@ -5,20 +5,20 @@ We generate self-contained, emoji-forward posts twice daily. Below are feature a
 ## Feature Summary (averages)
 
 - bullets :: 0 => avg_score=0.0 (n=6)
-- bullets :: 1+ => avg_score=0.0 (n=474)
-- cta :: question => avg_score=0.0 (n=459)
+- bullets :: 1+ => avg_score=0.0 (n=475)
+- cta :: question => avg_score=0.0 (n=460)
 - cta :: tip => avg_score=0.0 (n=2)
 - cta :: unknown => avg_score=0.0 (n=19)
 - emoji :: 0 => avg_score=0.0 (n=9)
-- emoji :: 2 => avg_score=0.0 (n=390)
+- emoji :: 2 => avg_score=0.0 (n=391)
 - emoji :: 3+ => avg_score=0.0 (n=81)
-- len :: <= 120 => avg_score=0.0 (n=469)
+- len :: <= 120 => avg_score=0.0 (n=470)
 - len :: <= 160 => avg_score=0.0 (n=9)
 - len :: <= 200 => avg_score=0.0 (n=1)
 - len :: <= 240 => avg_score=0.0 (n=1)
-- number :: no => avg_score=0.0 (n=201)
+- number :: no => avg_score=0.0 (n=202)
 - number :: yes => avg_score=0.0 (n=279)
-- question :: yes => avg_score=0.0 (n=480)
+- question :: yes => avg_score=0.0 (n=481)
 - style :: challenge => avg_score=0.0 (n=5)
 - style :: checklist => avg_score=0.0 (n=6)
 - style :: coach_tip => avg_score=0.0 (n=5)
@@ -29,13 +29,13 @@ We generate self-contained, emoji-forward posts twice daily. Below are feature a
 - style :: swipe_headlines => avg_score=0.0 (n=1)
 - style :: template_drop => avg_score=0.0 (n=5)
 - style :: unknown => avg_score=0.0 (n=19)
-- style :: unspecified => avg_score=0.0 (n=420)
+- style :: unspecified => avg_score=0.0 (n=421)
 - time :: early-afternoon => avg_score=0.0 (n=63)
 - time :: early-morning => avg_score=0.0 (n=294)
 - time :: evening => avg_score=0.0 (n=21)
 - time :: late-afternoon => avg_score=0.0 (n=14)
 - time :: morning => avg_score=0.0 (n=86)
-- time :: night => avg_score=0.0 (n=2)
+- time :: night => avg_score=0.0 (n=3)
 
 ## Ask ChatGPT
 
@@ -43,8 +43,8 @@ Using the summary and top posts, propose 5 editing rules to maximize engagement,
 
 ## Top Posts (samples)
 
+- Audit your skills fast to fill gaps and boost your career! 🚀🔍  | score=0.0 | emojis=2 | len=61 | style=unspecified | cta=question
 - 💼 Transition smoothly from public to private sector with these tips! 🚀  | score=0.0 | emojis=2 | len=70 | style=unspecified | cta=question
 - 📌 Don't let job search drag on—set 30-minute focused sessions. ⏰💼  | score=0.0 | emojis=2 | len=65 | style=unspecified | cta=question
 - Boost your negotiation skills in 24 hours—empower yourself! 💪🏾💼  | score=0.0 | emojis=3 | len=63 | style=unspecified | cta=question
 - Spotting red flags in job descriptions helps you dodge bad roles! 🚩🔍  | score=0.0 | emojis=2 | len=68 | style=unspecified | cta=question
-- 🗂️ Avoid vague answers—be specific with examples to impress! 🎯  | score=0.0 | emojis=3 | len=62 | style=unspecified | cta=question

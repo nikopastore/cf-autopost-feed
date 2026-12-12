@@ -1,19 +1,19 @@
 feature,bucket,avg_eng_score,n_posts
 bullets,0,0.0,6
-bullets,1+,0.0,474
-cta,question,0.0,459
+bullets,1+,0.0,475
+cta,question,0.0,460
 cta,tip,0.0,2
 cta,unknown,0.0,19
 emoji,0,0.0,9
-emoji,2,0.0,390
+emoji,2,0.0,391
 emoji,3+,0.0,81
-len,<= 120,0.0,469
+len,<= 120,0.0,470
 len,<= 160,0.0,9
 len,<= 200,0.0,1
 len,<= 240,0.0,1
-number,no,0.0,201
+number,no,0.0,202
 number,yes,0.0,279
-question,yes,0.0,480
+question,yes,0.0,481
 style,challenge,0.0,5
 style,checklist,0.0,6
 style,coach_tip,0.0,5
@@ -24,10 +24,10 @@ style,recruiter_inside,0.0,4
 style,swipe_headlines,0.0,1
 style,template_drop,0.0,5
 style,unknown,0.0,19
-style,unspecified,0.0,420
+style,unspecified,0.0,421
 time,early-afternoon,0.0,63
 time,early-morning,0.0,294
 time,evening,0.0,21
 time,late-afternoon,0.0,14
 time,morning,0.0,86
-time,night,0.0,2
+time,night,0.0,3
