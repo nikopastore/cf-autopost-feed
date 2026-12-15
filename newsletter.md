@@ -1,19 +1,19 @@
-# Career Forge — Weekly Digest (2026-12-08)
+# Career Forge — Weekly Digest (2026-12-15)
 
 ## Top Posts
-- **Spotting red flags in job descriptions helps you dodge bad roles! 🚩🔍**  
+- **Boost your salary negotiation skills in 24 hours with this challenge! 💼💪**  
   score=0.0 | style=unspecified | cta=question
-- **🗂️ Avoid vague answers—be specific with examples to impress! 🎯**  
+- **⚡ Disagree constructively and foster better relationships! 🤝✨**  
   score=0.0 | style=unspecified | cta=question
-- **Boost your salary negotiation game—confidence is key! 💪💰**  
+- **🎯 Revamp your resume with before/after transformations to stand out! 🚀**  
   score=0.0 | style=unspecified | cta=question
-- **Track your job search like a pro: applications, interviews, and offers are your key metrics! 📈🎯**  
+- **Audit your skills fast to fill gaps and boost your career! 🚀🔍**  
   score=0.0 | style=unspecified | cta=question
-- **Create a robust behavioral interview question bank in 48h! 🤓📚**  
+- **💼 Transition smoothly from public to private sector with these tips! 🚀**  
   score=0.0 | style=unspecified | cta=question
-- **Build a proof-of-work project in 48h to wow hiring managers! 🚀💼**  
+- **📌 Don't let job search drag on—set 30-minute focused sessions. ⏰💼**  
   score=0.0 | style=unspecified | cta=question
-- **⚡ Identify target companies quickly with focused AI prompts! 🚀**  
+- **Boost your negotiation skills in 24 hours—empower yourself! 💪🏾💼**  
   score=0.0 | style=unspecified | cta=question
 
 ## What worked (averages)
