@@ -5,20 +5,20 @@ We generate self-contained, emoji-forward posts twice daily. Below are feature a
 ## Feature Summary (averages)
 
 - bullets :: 0 => avg_score=0.0 (n=6)
-- bullets :: 1+ => avg_score=0.0 (n=482)
-- cta :: question => avg_score=0.0 (n=467)
+- bullets :: 1+ => avg_score=0.0 (n=483)
+- cta :: question => avg_score=0.0 (n=468)
 - cta :: tip => avg_score=0.0 (n=2)
 - cta :: unknown => avg_score=0.0 (n=19)
 - emoji :: 0 => avg_score=0.0 (n=9)
-- emoji :: 2 => avg_score=0.0 (n=397)
+- emoji :: 2 => avg_score=0.0 (n=398)
 - emoji :: 3+ => avg_score=0.0 (n=82)
-- len :: <= 120 => avg_score=0.0 (n=477)
+- len :: <= 120 => avg_score=0.0 (n=478)
 - len :: <= 160 => avg_score=0.0 (n=9)
 - len :: <= 200 => avg_score=0.0 (n=1)
 - len :: <= 240 => avg_score=0.0 (n=1)
 - number :: no => avg_score=0.0 (n=206)
-- number :: yes => avg_score=0.0 (n=282)
-- question :: yes => avg_score=0.0 (n=488)
+- number :: yes => avg_score=0.0 (n=283)
+- question :: yes => avg_score=0.0 (n=489)
 - style :: challenge => avg_score=0.0 (n=5)
 - style :: checklist => avg_score=0.0 (n=6)
 - style :: coach_tip => avg_score=0.0 (n=5)
@@ -29,12 +29,12 @@ We generate self-contained, emoji-forward posts twice daily. Below are feature a
 - style :: swipe_headlines => avg_score=0.0 (n=1)
 - style :: template_drop => avg_score=0.0 (n=5)
 - style :: unknown => avg_score=0.0 (n=19)
-- style :: unspecified => avg_score=0.0 (n=428)
+- style :: unspecified => avg_score=0.0 (n=429)
 - time :: early-afternoon => avg_score=0.0 (n=64)
 - time :: early-morning => avg_score=0.0 (n=294)
 - time :: evening => avg_score=0.0 (n=22)
 - time :: late-afternoon => avg_score=0.0 (n=14)
-- time :: morning => avg_score=0.0 (n=88)
+- time :: morning => avg_score=0.0 (n=89)
 - time :: night => avg_score=0.0 (n=6)
 
 ## Ask ChatGPT
@@ -43,8 +43,8 @@ Using the summary and top posts, propose 5 editing rules to maximize engagement,
 
 ## Top Posts (samples)
 
+- Master salary negotiation with natural scripts in 24 hours! 💼💪  | score=0.0 | emojis=2 | len=62 | style=unspecified | cta=question
 - 🔎 Boost your job search with strategic referrals! 🚀  | score=0.0 | emojis=2 | len=51 | style=unspecified | cta=question
 - Master networking as an introvert—build connections with ease! 🌟🤝  | score=0.0 | emojis=2 | len=65 | style=unspecified | cta=question
 - 🚀 Show you're coachable & high-agency in 48h! 🚀 Prove your adaptability.  | score=0.0 | emojis=2 | len=72 | style=unspecified | cta=question
 - Audit your skills fast! 📊 Identify gaps & plan growth—be proactive! 🚀  | score=0.0 | emojis=2 | len=69 | style=unspecified | cta=question
-- Boost your salary negotiation skills in 24 hours with this challenge! 💼💪  | score=0.0 | emojis=2 | len=72 | style=unspecified | cta=question
