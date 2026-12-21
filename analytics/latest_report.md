@@ -1,9 +1,11 @@
 # Career Forge — Analytics Report
 
-_Generated: 2026-12-20T17:36:35.642507-07:00_
+_Generated: 2026-12-21T15:31:10.244253-07:00_
 
 ## Top 5 Posts (by engagement score)
 
+- **Master salary negotiation with data-backed confidence 💼💪.**  
+  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-21T14:33:01-07:00 | style=unspecified | cta=question
 - **Master negotiation with this proven 4-step checklist for success. 💼🤝**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-20T10:38:33-07:00 | style=unspecified | cta=question
 - **Master salary negotiation with natural scripts in 24 hours! 💼💪**  
@@ -12,8 +14,6 @@ _Generated: 2026-12-20T17:36:35.642507-07:00_
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-18T11:00:12-07:00 | style=unspecified | cta=question
 - **Master networking as an introvert—build connections with ease! 🌟🤝**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-17T11:15:44-07:00 | style=unspecified | cta=question
-- **🚀 Show you're coachable & high-agency in 48h! 🚀 Prove your adaptability.**  
-  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-16T14:35:07-07:00 | style=unspecified | cta=question
 
 ## Performance by Style
 
@@ -27,23 +27,23 @@ _Generated: 2026-12-20T17:36:35.642507-07:00_
 - swipe_headlines: avg_score=0.0 (n=1)
 - template_drop: avg_score=0.0 (n=5)
 - unknown: avg_score=0.0 (n=19)
-- unspecified: avg_score=0.0 (n=430)
+- unspecified: avg_score=0.0 (n=431)
 
 ## Performance by CTA Type
 
-- question: avg_score=0.0 (n=469)
+- question: avg_score=0.0 (n=470)
 - tip: avg_score=0.0 (n=2)
 - unknown: avg_score=0.0 (n=19)
 
 ## Emoji Count in Title
 
 - 0: avg_score=0.0 (n=9)
-- 2: avg_score=0.0 (n=399)
+- 2: avg_score=0.0 (n=400)
 - 3+: avg_score=0.0 (n=82)
 
 ## Title Length
 
-- <= 120: avg_score=0.0 (n=479)
+- <= 120: avg_score=0.0 (n=480)
 - <= 160: avg_score=0.0 (n=9)
 - <= 200: avg_score=0.0 (n=1)
 - <= 240: avg_score=0.0 (n=1)
@@ -51,20 +51,20 @@ _Generated: 2026-12-20T17:36:35.642507-07:00_
 ## Numbers / % / $ Present
 
 - no: avg_score=0.0 (n=206)
-- yes: avg_score=0.0 (n=284)
+- yes: avg_score=0.0 (n=285)
 
 ## Question Mark Present
 
-- yes: avg_score=0.0 (n=490)
+- yes: avg_score=0.0 (n=491)
 
 ## Bullets Present in Description
 
 - 0: avg_score=0.0 (n=6)
-- 1+: avg_score=0.0 (n=484)
+- 1+: avg_score=0.0 (n=485)
 
 ## Local Post Time Bucket
 
-- early-afternoon: avg_score=0.0 (n=64)
+- early-afternoon: avg_score=0.0 (n=65)
 - early-morning: avg_score=0.0 (n=294)
 - evening: avg_score=0.0 (n=22)
 - late-afternoon: avg_score=0.0 (n=14)
