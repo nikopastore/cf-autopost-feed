@@ -5,20 +5,20 @@ We generate self-contained, emoji-forward posts twice daily. Below are feature a
 ## Feature Summary (averages)
 
 - bullets :: 0 => avg_score=0.0 (n=6)
-- bullets :: 1+ => avg_score=0.0 (n=485)
-- cta :: question => avg_score=0.0 (n=470)
+- bullets :: 1+ => avg_score=0.0 (n=486)
+- cta :: question => avg_score=0.0 (n=471)
 - cta :: tip => avg_score=0.0 (n=2)
 - cta :: unknown => avg_score=0.0 (n=19)
 - emoji :: 0 => avg_score=0.0 (n=9)
-- emoji :: 2 => avg_score=0.0 (n=400)
+- emoji :: 2 => avg_score=0.0 (n=401)
 - emoji :: 3+ => avg_score=0.0 (n=82)
-- len :: <= 120 => avg_score=0.0 (n=480)
+- len :: <= 120 => avg_score=0.0 (n=481)
 - len :: <= 160 => avg_score=0.0 (n=9)
 - len :: <= 200 => avg_score=0.0 (n=1)
 - len :: <= 240 => avg_score=0.0 (n=1)
-- number :: no => avg_score=0.0 (n=206)
+- number :: no => avg_score=0.0 (n=207)
 - number :: yes => avg_score=0.0 (n=285)
-- question :: yes => avg_score=0.0 (n=491)
+- question :: yes => avg_score=0.0 (n=492)
 - style :: challenge => avg_score=0.0 (n=5)
 - style :: checklist => avg_score=0.0 (n=6)
 - style :: coach_tip => avg_score=0.0 (n=5)
@@ -29,8 +29,8 @@ We generate self-contained, emoji-forward posts twice daily. Below are feature a
 - style :: swipe_headlines => avg_score=0.0 (n=1)
 - style :: template_drop => avg_score=0.0 (n=5)
 - style :: unknown => avg_score=0.0 (n=19)
-- style :: unspecified => avg_score=0.0 (n=431)
-- time :: early-afternoon => avg_score=0.0 (n=65)
+- style :: unspecified => avg_score=0.0 (n=432)
+- time :: early-afternoon => avg_score=0.0 (n=66)
 - time :: early-morning => avg_score=0.0 (n=294)
 - time :: evening => avg_score=0.0 (n=22)
 - time :: late-afternoon => avg_score=0.0 (n=14)
@@ -43,8 +43,8 @@ Using the summary and top posts, propose 5 editing rules to maximize engagement,
 
 ## Top Posts (samples)
 
+- Master respectful disagreement to showcase leadership skills. 🤝💡  | score=0.0 | emojis=2 | len=64 | style=unspecified | cta=question
 - Master salary negotiation with data-backed confidence 💼💪.  | score=0.0 | emojis=2 | len=57 | style=unspecified | cta=question
 - Master negotiation with this proven 4-step checklist for success. 💼🤝  | score=0.0 | emojis=2 | len=68 | style=unspecified | cta=question
 - Master salary negotiation with natural scripts in 24 hours! 💼💪  | score=0.0 | emojis=2 | len=62 | style=unspecified | cta=question
 - 🔎 Boost your job search with strategic referrals! 🚀  | score=0.0 | emojis=2 | len=51 | style=unspecified | cta=question
-- Master networking as an introvert—build connections with ease! 🌟🤝  | score=0.0 | emojis=2 | len=65 | style=unspecified | cta=question
