@@ -1,6 +1,6 @@
 # Career Forge — Analytics Report
 
-_Generated: 2026-12-22T13:47:33.456087-07:00_
+_Generated: 2026-12-22T18:36:33.331452-07:00_
 
 ## Top 5 Posts (by engagement score)
 
