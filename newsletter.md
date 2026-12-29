@@ -1,19 +1,19 @@
-# Career Forge — Weekly Digest (2026-12-21)
+# Career Forge — Weekly Digest (2026-12-29)
 
 ## Top Posts
-- **Master salary negotiation with data-backed confidence 💼💪.**  
+- **Create a focused 10-company pipeline this week—maximize your efforts for success! 🎯💪**  
   score=0.0 | style=unspecified | cta=question
-- **Master negotiation with this proven 4-step checklist for success. 💼🤝**  
+- **🤝 Don't overbook your calendar—set clear time blocks for job searching. ⏰📅**  
   score=0.0 | style=unspecified | cta=question
-- **Master salary negotiation with natural scripts in 24 hours! 💼💪**  
+- **🗂️ Embrace disagreement by showcasing your ability to handle conflict with grace and insight. 🤝✨**  
   score=0.0 | style=unspecified | cta=question
-- **🔎 Boost your job search with strategic referrals! 🚀**  
+- **Transform your resume bullets in 48 hours for impact! 🚀📄**  
   score=0.0 | style=unspecified | cta=question
-- **Master networking as an introvert—build connections with ease! 🌟🤝**  
+- **Boost your resume with quantifiable impact—stand out in seconds! 📈🚀**  
   score=0.0 | style=unspecified | cta=question
-- **🚀 Show you're coachable & high-agency in 48h! 🚀 Prove your adaptability.**  
+- **Quantify results with concrete numbers for impact—no fluff! 💪📊**  
   score=0.0 | style=unspecified | cta=question
-- **Audit your skills fast! 📊 Identify gaps & plan growth—be proactive! 🚀**  
+- **Master respectful disagreement to showcase leadership skills. 🤝💡**  
   score=0.0 | style=unspecified | cta=question
 
 ## What worked (averages)
