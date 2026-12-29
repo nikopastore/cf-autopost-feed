@@ -5,20 +5,20 @@ We generate self-contained, emoji-forward posts twice daily. Below are feature a
 ## Feature Summary (averages)
 
 - bullets :: 0 => avg_score=0.0 (n=6)
-- bullets :: 1+ => avg_score=0.0 (n=491)
-- cta :: question => avg_score=0.0 (n=476)
+- bullets :: 1+ => avg_score=0.0 (n=492)
+- cta :: question => avg_score=0.0 (n=477)
 - cta :: tip => avg_score=0.0 (n=2)
 - cta :: unknown => avg_score=0.0 (n=19)
 - emoji :: 0 => avg_score=0.0 (n=9)
-- emoji :: 2 => avg_score=0.0 (n=405)
+- emoji :: 2 => avg_score=0.0 (n=406)
 - emoji :: 3+ => avg_score=0.0 (n=83)
-- len :: <= 120 => avg_score=0.0 (n=486)
+- len :: <= 120 => avg_score=0.0 (n=487)
 - len :: <= 160 => avg_score=0.0 (n=9)
 - len :: <= 200 => avg_score=0.0 (n=1)
 - len :: <= 240 => avg_score=0.0 (n=1)
 - number :: no => avg_score=0.0 (n=209)
-- number :: yes => avg_score=0.0 (n=288)
-- question :: yes => avg_score=0.0 (n=497)
+- number :: yes => avg_score=0.0 (n=289)
+- question :: yes => avg_score=0.0 (n=498)
 - style :: challenge => avg_score=0.0 (n=5)
 - style :: checklist => avg_score=0.0 (n=6)
 - style :: coach_tip => avg_score=0.0 (n=5)
@@ -29,11 +29,11 @@ We generate self-contained, emoji-forward posts twice daily. Below are feature a
 - style :: swipe_headlines => avg_score=0.0 (n=1)
 - style :: template_drop => avg_score=0.0 (n=5)
 - style :: unknown => avg_score=0.0 (n=19)
-- style :: unspecified => avg_score=0.0 (n=437)
+- style :: unspecified => avg_score=0.0 (n=438)
 - time :: early-afternoon => avg_score=0.0 (n=69)
 - time :: early-morning => avg_score=0.0 (n=294)
 - time :: evening => avg_score=0.0 (n=22)
-- time :: late-afternoon => avg_score=0.0 (n=14)
+- time :: late-afternoon => avg_score=0.0 (n=15)
 - time :: morning => avg_score=0.0 (n=92)
 - time :: night => avg_score=0.0 (n=6)
 
@@ -43,8 +43,8 @@ Using the summary and top posts, propose 5 editing rules to maximize engagement,
 
 ## Top Posts (samples)
 
+- Create a focused 10-company pipeline this week—maximize your efforts for success! 🎯💪  | score=0.0 | emojis=2 | len=84 | style=unspecified | cta=question
 - 🤝 Don't overbook your calendar—set clear time blocks for job searching. ⏰📅  | score=0.0 | emojis=2 | len=74 | style=unspecified | cta=question
 - 🗂️ Embrace disagreement by showcasing your ability to handle conflict with grace and insight. 🤝✨  | score=0.0 | emojis=4 | len=96 | style=unspecified | cta=question
 - Transform your resume bullets in 48 hours for impact! 🚀📄  | score=0.0 | emojis=2 | len=56 | style=unspecified | cta=question
 - Boost your resume with quantifiable impact—stand out in seconds! 📈🚀  | score=0.0 | emojis=2 | len=67 | style=unspecified | cta=question
-- Quantify results with concrete numbers for impact—no fluff! 💪📊  | score=0.0 | emojis=2 | len=62 | style=unspecified | cta=question

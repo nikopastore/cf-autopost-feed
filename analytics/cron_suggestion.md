@@ -5,7 +5,7 @@ Based on average engagement by **local time bucket** (America/Phoenix).
 - early-afternoon: avg_score=0.00 (n=69)
 - early-morning: avg_score=0.00 (n=294)
 - evening: avg_score=0.00 (n=22)
-- late-afternoon: avg_score=0.00 (n=14)
+- late-afternoon: avg_score=0.00 (n=15)
 - morning: avg_score=0.00 (n=92)
 - night: avg_score=0.00 (n=6)
 
